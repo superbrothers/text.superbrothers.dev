@@ -20,7 +20,7 @@ Analogue 3D で Bluetooth コントローラの接続が不安定だったり遅
 
 調べてみると、どうやら Analogue 3D は Bluetooth のアンテナ/部品が背面の HDMI ポート付近に配置されており、4K 出力時に HDMI ケーブルから漏れ出る電磁波が 2.4GHz 帯の Bluetooth 信号に干渉しているのが原因らしいことがわかった。
 
-[This HDMI cord from Amazon solved all my Bluetooth Connection Problems : r/AnalogueInc](https://www.reddit.com/r/AnalogueInc/comments/1rgvbmj/this_hdmi_cord_from_amazon_solved_all_my/)
+- [This HDMI cord from Amazon solved all my Bluetooth Connection Problems : r/AnalogueInc](https://www.reddit.com/r/AnalogueInc/comments/1rgvbmj/this_hdmi_cord_from_amazon_solved_all_my/)
 
 付属の HDMI ケーブルは細くて取り回しはいいもののシールドが十分ではないようで、ケーブル自体がノイズを放射してしまっているようだった。
 
