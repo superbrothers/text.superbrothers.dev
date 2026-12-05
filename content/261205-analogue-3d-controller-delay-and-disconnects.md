@@ -2,6 +2,8 @@
 title: "Analogue 3D でコントローラの遅延や接続切れが起きたら HDMI ケーブルを疑うといい"
 date: 2026-12-05T09:47:00+09:00
 draft: false
+images:
+- /ogp/261205-analogue-3d-controller-delay-and-disconnects.png
 tags:
 - diary
 - game
